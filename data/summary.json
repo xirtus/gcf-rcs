@@ -1,0 +1,16 @@
+{
+  "center_mae_mu": 0.030568839723450997,
+  "contact_positions": 65,
+  "quadrature_13_mae_mu": 0.0001847517622941894,
+  "quadrature_13_truncated_mae_mu": 0.00020203269334677642,
+  "reference_footprint_nodes": 9409,
+  "runoff_final_m3": {
+    "mass_error_m3": 1.387778780030589e-16,
+    "outlet_pending_m3": 0.07999999999999993,
+    "rainfall_m3": 0.15000000000000008,
+    "receiver_stored_m3": 0.07,
+    "road_storage_m3": 7.50856716584958e-26,
+    "t_s": 45.25
+  },
+  "runoff_mass_error_max_m3": 1.6236816917565046e-16
+}
